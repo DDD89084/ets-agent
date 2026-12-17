@@ -57,7 +57,26 @@ ets-agent/
 
 ## 快速开始
 
-### 1. 安装依赖
+### 方式一：豆包云电脑（0 门槛，推荐）
+
+不用电脑、不用写代码、不用自己装环境。手机上点几下，云电脑替你跑：
+
+1. 打开**豆包**，切换到**工作模式**；
+2. 调到**云电脑**；
+3. 把本仓库根目录 [`CLOUD_PC_PROMPT.md`](CLOUD_PC_PROMPT.md) 里的「提示词正文」整段粘贴给云电脑里的助手，并让它先拉取本仓库：
+
+   ```bash
+   git clone https://github.com/DDD89084/ets-agent.git
+   ```
+
+4. 按提示在云电脑本机配置你自己的账号（`account.json` 只保存在云电脑本机，**不要把手机号、密码、验证码发到 Issue、评论或任何公开的地方**）；
+5. 剩下的拉代码、装依赖、运行和汇报，都交给云电脑按提示词约定执行。
+
+> 仅供学习研究，与 E听说 官方无关。请先读上方免责声明，勿用于代做或刷分。
+
+### 方式二：本地运行（进阶）
+
+#### 1. 安装依赖
 
 Python 3.9+，系统需安装 `ffmpeg`：
 
@@ -65,7 +84,7 @@ Python 3.9+，系统需安装 `ffmpeg`：
 pip install requests pyzipper edge-tts imageio-ffmpeg
 ```
 
-### 2. 配置账号
+#### 2. 配置账号
 
 ```bash
 cp account.example.json account.json
@@ -74,7 +93,7 @@ cp account.example.json account.json
 
 > `account.json`、登录态（`home/`）、录音与克隆音色数据**仅保存在本机**，不要提交到仓库。
 
-### 3. 运行作业自动化
+#### 3. 运行作业自动化
 
 ```bash
 python3 run_daily.py
@@ -90,7 +109,7 @@ python3 run_daily.py
    - 其余新作业自动完成。
 4. 运行摘要写入 `home/last_report.json`。
 
-### 4. 运行单词 PK（可选）
+#### 4. 运行单词 PK（可选）
 
 ```bash
 python3 pk_run.py 3    # 数字为场数，默认 3
