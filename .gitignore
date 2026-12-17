@@ -1,0 +1,21 @@
+# 账号与登录态（禁止提交）
+account.json
+home/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# 克隆音色模型 / 录音 / 试听（体积大且涉隐私，按 voice/README.md 自行准备）
+voice/Audio8_TTS/
+voice/sample*.m4a
+voice/sample*.wav
+voice/deliver/
+
+# 前端依赖
+node_modules/
+
+# 本地运行报告
+pk_last_results.json

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Fastets" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">#F2F2F7</item>
+        <item name="android:statusBarColor">#F7F7FA</item>
+        <item name="android:navigationBarColor">#F7F7FA</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="colorPrimary">#3478F6</item>
+        <item name="colorAccent">#3478F6</item>
+    </style>
+</resources>
